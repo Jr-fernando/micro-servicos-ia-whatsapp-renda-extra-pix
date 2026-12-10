@@ -11,3 +11,9 @@ Catálogo prático para prestar serviços digitais rápidos (cardápios persuasi
 ## 🛠️ Ferramentas Gratuitas
 - 📢 [Gerador Grátis de Copy Magnética para WhatsApp & Telegram](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-copy-divulgacao-telegram.html)
 - 🎯 [Quiz de 20s: Descubra Seu Melhor Modelo](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-renda-ia.html)
+
+## 📚 Guias Rápidos 2026 (`FAQPage` — Teste VIP `R$ 5,90` / `R$ 9,90`)
+- 💬 [50 Micro-Serviços de IA em 20 Minutos pelo WhatsApp no PIX](https://jr-fernando.github.io/viral-ai-tiktok-hub/ganhar-dinheiro-whatsapp-micro-servicos-ia-pix.html)
+- 📸 [Como Criar Influencer Digital IA Ultra-Realista iPhone 26mm 24h](https://jr-fernando.github.io/viral-ai-tiktok-hub/como-criar-influencer-digital-ia-realista-24h.html)
+- 🎬 [150 Prompts Google Veo 3.1 & Pixar 3D Personagem Fixo em JSON](https://jr-fernando.github.io/viral-ai-tiktok-hub/prompts-google-veo-3-personagem-fixo-json.html)
+- 📢 [Divulgar Link, Bot e Serviços no Automático 24h (`R$ 9,90`)](https://jr-fernando.github.io/viral-ai-tiktok-hub/divulgar-link-afiliado-bot-telegram-automatico-24h.html)
