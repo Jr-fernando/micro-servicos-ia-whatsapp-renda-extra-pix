@@ -17,3 +17,10 @@ Catálogo prático para prestar serviços digitais rápidos (cardápios persuasi
 - 📸 [Como Criar Influencer Digital IA Ultra-Realista iPhone 26mm 24h](https://jr-fernando.github.io/viral-ai-tiktok-hub/como-criar-influencer-digital-ia-realista-24h.html)
 - 🎬 [150 Prompts Google Veo 3.1 & Pixar 3D Personagem Fixo em JSON](https://jr-fernando.github.io/viral-ai-tiktok-hub/prompts-google-veo-3-personagem-fixo-json.html)
 - 📢 [Divulgar Link, Bot e Serviços no Automático 24h (`R$ 9,90`)](https://jr-fernando.github.io/viral-ai-tiktok-hub/divulgar-link-afiliado-bot-telegram-automatico-24h.html)
+
+---
+
+## 🚀 Novas Ferramentas Grátis & Destaques do Ecossistema (19 Bots • Zero Login)
+- 🍊 **[Gerador Grátis de Roteiro & Prompt 3D de Frutas Falantes / Historinhas Virais](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-historinhas-3d-frutas-ia.html)** • Bot: [@AnimaHistoriasTVBot](https://t.me/AnimaHistoriasTVBot?start=gh_cross) *(cenas ilustrativas; consulte opções no bot)*
+- 📡 **[Simulador B2B de Alcance, Break-Even & Copy 4 Linhas (Rede 143+ Comunidades Telegram)](https://jr-fernando.github.io/viral-ai-tiktok-hub/simulador-alcance-rede-divulgacao-telegram.html)** • Bots: [@MegaRedeAnunciosBot](https://t.me/MegaRedeAnunciosBot?start=gh_cross) • [@DivulgaTurboBRBot](https://t.me/DivulgaTurboBRBot?start=gh_cross) • [@PromoBlastAdsBot](https://t.me/PromoBlastAdsBot?start=gh_cross)
+- 🤖 **[Catálogo Completo Filtrável dos 19 Bots Automatizados 24h](https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/)**
